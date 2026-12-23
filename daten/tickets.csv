@@ -1,44 +1,44 @@
 ticket_id,erstellt,erledigt,kategorie,ort,stockwerk,zustaendig,text
 T00001,2026-01-05 09:15,2026-01-11 11:08,Licht,1.20,1,Facility,"Blendung durch Sonne, Storen klemmt"
-T00002,2026-01-06 11:09,2026-01-08 13:01,Dockingstation,1.20,1,IT,Dockingstation erkennt Laptop nicht
+T00002,2026-01-06 11:09,2026-01-08 13:01,Dockingstation,1.OG 20,1,IT,Dockingstation erkennt Laptop nicht
 T00003,2026-01-07 12:03,2026-01-09 17:10,Licht,3.46,3,Facility,Lampe defekt
-T00004,2026-01-08 16:33,2026-01-12 16:43,Reinigung,3.71,3,Facility,Abfall nicht geleert
+T00004,2026-01-08 16:33,2026-01-12 16:43,Reinigung,3-71,3,Facility,Abfall nicht geleert
 T00005,2026-01-09 15:01,2026-01-12 10:53,Dockingstation,2.09,2,IT,Kein Strom über Dockingstation
 T00006,2026-01-12 11:31,2026-01-14 09:18,WLAN,3.72,3,IT,Langsames WLAN in der Ecke
 T00007,2026-01-13 12:49,2026-01-14 09:12,Bildschirm,2.46,2,IT,Bildschirm flackert wieder
-T00008,2026-01-14 15:06,2026-01-16 16:05,Klima,2.18,2,Facility,"Über 28 Grad, unerträglich"
-T00009,2026-01-15 15:02,2026-01-15 17:23,Dockingstation,3.58,3,IT,Kein Strom über Dockingstation
+T00008,2026-01-14 15:06,2026-01-16 16:05,Klima,2-18,2,Facility,"Über 28 Grad, unerträglich"
+T00009,2026-01-15 15:02,2026-01-15 17:23,Dockingstation,3-58,3,IT,Kein Strom über Dockingstation
 T00010,2026-01-16 10:22,2026-01-18 08:16,WLAN,2.69,2,IT,WLAN bricht ab
 T00011,2026-01-19 10:09,2026-01-21 15:07,Bildschirm,3.08,3,IT,Bildschirm flackert
-T00012,2026-01-20 08:16,2026-01-22 12:59,Reinigung,2.09,2,Facility,Abfall nicht geleert
+T00012,2026-01-20 08:16,2026-01-22 12:59,Reinigung,2.09 ,2,Facility,Abfall nicht geleert
 T00013,2026-01-21 14:50,2026-01-22 07:58,Möbel,3.40,3,Facility,Tisch lässt sich nicht verstellen
 T00014,2026-01-22 10:05,2026-01-24 12:32,Licht,2.39,2,Facility,"Blendung durch Sonne, Storen klemmt"
 T00015,2026-01-23 10:56,2026-01-27 11:27,Licht,3.13,3,Facility,"Blendung durch Sonne, Storen klemmt"
-T00016,2026-01-26 13:06,2026-01-27 07:03,Lärm,3.37,3,Facility,Telefonate im Grossraum stören
-T00017,2026-01-27 07:45,2026-02-01 08:34,Möbel,3.63,3,Facility,Tisch lässt sich nicht verstellen
+T00016,2026-01-26 13:06,2026-01-27 07:03,Lärm,3.OG 37,3,Facility,Telefonate im Grossraum stören
+T00017,2026-01-27 07:45,2026-02-01 08:34,Möbel,3.OG 63,3,Facility,Tisch lässt sich nicht verstellen
 T00018,2026-01-28 12:05,2026-02-01 17:42,Reinigung,3.33,3,Facility,Tisch nicht gereinigt
 T00019,2026-01-29 07:56,2026-01-31 14:34,Reinigung,2.21,2,Facility,Tisch nicht gereinigt
 T00020,2026-01-29 10:27,2026-01-31 07:34,Lärm,3.42,3,Facility,Telefonate im Grossraum stören
 T00021,2026-01-30 10:47,2026-01-31 12:31,Dockingstation,1.18,1,IT,Kein Strom über Dockingstation
-T00022,2026-02-02 14:21,2026-02-04 10:37,Licht,2.61,2,Facility,Lampe defekt
-T00023,2026-02-03 15:11,2026-02-04 17:22,Dockingstation,1.13,1,IT,Kein Strom über Dockingstation
+T00022,2026-02-02 14:21,2026-02-04 10:37,Licht,2.OG 61,2,Facility,Lampe defekt
+T00023,2026-02-03 15:11,2026-02-04 17:22,Dockingstation,1.13 ,1,IT,Kein Strom über Dockingstation
 T00024,2026-02-03 14:24,2026-02-05 10:42,Lärm,3.42,3,Facility,Telefonate im Grossraum stören
 T00025,2026-02-04 08:21,2026-02-06 13:57,Reinigung,1.19,1,Facility,Tisch nicht gereinigt
 T00026,2026-02-04 10:35,2026-02-06 08:05,Bildschirm,3.47,3,IT,Bildschirm flackert wieder
-T00027,2026-02-05 13:24,2026-02-10 08:13,Lärm,1.02,1,Facility,Telefonate im Grossraum stören
+T00027,2026-02-05 13:24,2026-02-10 08:13,Lärm,1.02 ,1,Facility,Telefonate im Grossraum stören
 T00028,2026-02-06 10:32,2026-02-08 11:29,Dockingstation,2.59,2,IT,Kein Strom über Dockingstation
 T00029,2026-02-06 12:36,2026-02-07 13:23,Bildschirm,3.58,3,IT,Bildschirm flackert wieder
 T00030,2026-02-09 10:50,2026-02-10 16:12,WLAN,1.14,1,IT,WLAN bricht ab
 T00031,2026-02-10 13:32,2026-02-11 07:46,WLAN,3.05,3,IT,WLAN bricht ab
-T00032,2026-02-10 07:45,2026-02-11 07:22,Bildschirm,2.40,2,IT,Bildschirm flackert wieder
+T00032,2026-02-10 07:45,2026-02-11 07:22,Bildschirm,2.40 ,2,IT,Bildschirm flackert wieder
 T00033,2026-02-10 15:26,2026-02-11 09:21,Lärm,3.30,3,Facility,Telefonate im Grossraum stören
 T00034,2026-02-11 09:31,2026-02-13 09:47,WLAN,3.62,3,IT,Langsames WLAN in der Ecke
 T00035,2026-02-12 11:38,2026-02-13 11:40,Dockingstation,2.64,2,IT,Dockingstation erkennt Laptop nicht
-T00036,2026-02-13 08:39,2026-02-18 09:25,Reinigung,2.07,2,Facility,Tisch nicht gereinigt
+T00036,2026-02-13 08:39,2026-02-18 09:25,Reinigung,2.OG 07,2,Facility,Tisch nicht gereinigt
 T00037,2026-02-16 14:32,2026-02-19 13:24,Reinigung,2.59,2,Facility,Tisch nicht gereinigt
 T00038,2026-02-17 11:40,2026-02-23 08:35,Lärm,3.68,3,Facility,Telefonate im Grossraum stören
 T00039,2026-02-18 09:23,2026-02-19 07:53,Dockingstation,1.16,1,IT,Dockingstation erkennt Laptop nicht
-T00040,2026-02-18 07:17,2026-02-24 13:50,Lärm,2.42,2,Facility,Telefonate im Grossraum stören
+T00040,2026-02-18 07:17,2026-02-24 13:50,Lärm,2.OG 42,2,Facility,Telefonate im Grossraum stören
 T00041,2026-02-19 15:55,2026-02-23 15:16,Möbel,3.06,3,Facility,Tisch lässt sich nicht verstellen
 T00042,2026-02-20 10:59,2026-02-22 14:09,Licht,2.02,2,Facility,Lampe defekt
 T00043,2026-02-20 12:59,2026-02-20 07:02,Bildschirm,3.47,3,IT,Zweiter Bildschirm bleibt schwarz
@@ -50,27 +50,27 @@ T00048,2026-02-26 14:35,2026-02-27 12:33,Bildschirm,3.34,3,IT,Bildschirm flacker
 T00049,2026-02-27 07:51,2026-02-28 13:47,Reinigung,3.71,3,Facility,Tisch nicht gereinigt
 T00050,2026-02-27 07:14,2026-02-27 12:12,Bildschirm,2.40,2,IT,Zweiter Bildschirm bleibt schwarz
 T00051,2026-03-02 07:36,2026-03-02 14:25,Dockingstation,3.65,3,IT,Kein Strom über Dockingstation
-T00052,2026-03-02 13:09,2026-03-07 12:07,Lärm,2.31,2,Facility,Telefonate im Grossraum stören
+T00052,2026-03-02 13:09,2026-03-07 12:07,Lärm,2-31,2,Facility,Telefonate im Grossraum stören
 T00053,2026-03-03 15:34,2026-03-07 12:37,Möbel,1.23,1,Facility,Tisch lässt sich nicht verstellen
 T00054,2026-03-04 16:19,2026-03-06 16:51,WLAN,1.19,1,IT,WLAN bricht ab
 T00055,2026-03-05 12:56,2026-03-08 11:52,Reinigung,2.22,2,Facility,Tisch nicht gereinigt
 T00056,2026-03-06 14:16,2026-03-11 16:05,Lärm,3.52,3,Facility,Telefonate im Grossraum stören
 T00057,2026-03-09 15:22,2026-03-12 11:35,Lärm,2.42,2,Facility,Drucker zu laut
 T00058,2026-03-10 16:34,2026-03-11 12:06,WLAN,2.52,2,IT,Langsames WLAN in der Ecke
-T00059,2026-03-11 08:29,2026-03-13 08:31,Bildschirm,2.58,2,IT,Bildschirm flackert wieder
+T00059,2026-03-11 08:29,2026-03-13 08:31,Bildschirm,2-58,2,IT,Bildschirm flackert wieder
 T00060,2026-03-12 11:21,2026-03-14 09:15,Bildschirm,2.50,2,IT,Bildschirm flackert wieder
 T00061,2026-03-13 07:25,2026-03-15 11:37,Möbel,3.27,3,Facility,Tisch lässt sich nicht verstellen
-T00062,2026-03-16 07:34,2026-03-21 16:08,Licht,1.18,1,Facility,"Blendung durch Sonne, Storen klemmt"
-T00063,2026-03-17 10:40,2026-03-19 17:23,Reinigung,2.51,2,Facility,Tisch nicht gereinigt
+T00062,2026-03-16 07:34,2026-03-21 16:08,Licht,1-18,1,Facility,"Blendung durch Sonne, Storen klemmt"
+T00063,2026-03-17 10:40,2026-03-19 17:23,Reinigung,2-51,2,Facility,Tisch nicht gereinigt
 T00064,2026-03-18 12:33,2026-03-22 07:54,Licht,3.35,3,Facility,Lampe defekt
-T00065,2026-03-19 14:50,2026-03-23 15:13,Möbel,1.15,1,Facility,Stuhl defekt
+T00065,2026-03-19 14:50,2026-03-23 15:13,Möbel,Platz 1.15,1,Facility,Stuhl defekt
 T00066,2026-03-20 13:04,2026-03-24 08:34,Lärm,2.58,2,Facility,Drucker zu laut
 T00067,2026-03-23 10:12,2026-03-28 07:10,Klima,3.02,3,Facility,"Über 28 Grad, unerträglich"
 T00068,2026-03-23 15:31,2026-03-23 08:15,Bildschirm,2.40,2,IT,Bildschirm flackert wieder
-T00069,2026-03-24 07:45,2026-03-26 17:04,Bildschirm,2.02,2,IT,Bildschirm flackert wieder
-T00070,2026-03-25 14:18,2026-03-31 11:10,Reinigung,2.45,2,Facility,Tisch nicht gereinigt
-T00071,2026-03-26 09:45,2026-03-27 17:52,Bildschirm,3.31,3,IT,Zweiter Bildschirm bleibt schwarz
-T00072,2026-03-27 13:03,2026-03-31 08:53,Reinigung,3.19,3,Facility,Abfall nicht geleert
+T00069,2026-03-24 07:45,2026-03-26 17:04,Bildschirm,2.02 ,2,IT,Bildschirm flackert wieder
+T00070,2026-03-25 14:18,2026-03-31 11:10,Reinigung,2-45,2,Facility,Tisch nicht gereinigt
+T00071,2026-03-26 09:45,2026-03-27 17:52,Bildschirm,3-31,3,IT,Zweiter Bildschirm bleibt schwarz
+T00072,2026-03-27 13:03,2026-03-31 08:53,Reinigung,3.OG 19,3,Facility,Abfall nicht geleert
 T00073,2026-03-30 09:13,2026-04-05 12:02,Reinigung,3.06,3,Facility,Abfall nicht geleert
 T00074,2026-03-31 16:00,2026-04-05 07:29,Licht,3.31,3,Facility,"Blendung durch Sonne, Storen klemmt"
 T00075,2026-04-01 07:17,2026-04-03 12:44,Reinigung,3.30,3,Facility,Abfall nicht geleert
@@ -79,38 +79,38 @@ T00077,2026-04-07 11:21,2026-04-07 15:31,Bildschirm,3.68,3,IT,Zweiter Bildschirm
 T00078,2026-04-08 07:27,2026-04-10 08:36,Möbel,2.62,2,Facility,Stuhl defekt
 T00079,2026-04-09 07:37,2026-04-11 11:30,Dockingstation,3.43,3,IT,Kein Strom über Dockingstation
 T00080,2026-04-10 09:52,2026-04-11 15:01,Bildschirm,3.40,3,IT,Zweiter Bildschirm bleibt schwarz
-T00081,2026-04-13 15:13,2026-04-15 07:57,WLAN,1.24,1,IT,WLAN bricht ab
+T00081,2026-04-13 15:13,2026-04-15 07:57,WLAN,1-24,1,IT,WLAN bricht ab
 T00082,2026-04-14 09:50,2026-04-16 07:17,Dockingstation,3.52,3,IT,Dockingstation erkennt Laptop nicht
-T00083,2026-04-15 16:56,2026-04-18 07:51,Dockingstation,3.36,3,IT,Dockingstation erkennt Laptop nicht
+T00083,2026-04-15 16:56,2026-04-18 07:51,Dockingstation,Platz 3.36,3,IT,Dockingstation erkennt Laptop nicht
 T00084,2026-04-16 09:16,2026-04-17 07:54,Licht,2.36,2,Facility,"Blendung durch Sonne, Storen klemmt"
 T00085,2026-04-17 11:02,2026-04-18 12:14,WLAN,2.11,2,IT,WLAN bricht ab
-T00086,2026-04-20 12:33,2026-04-21 08:31,Möbel,1.09,1,Facility,Tisch lässt sich nicht verstellen
+T00086,2026-04-20 12:33,2026-04-21 08:31,Möbel,1.OG 09,1,Facility,Tisch lässt sich nicht verstellen
 T00087,2026-04-21 09:31,2026-04-23 17:03,Möbel,2.35,2,Facility,Tisch lässt sich nicht verstellen
 T00088,2026-04-22 15:31,2026-04-23 15:17,Reinigung,2.24,2,Facility,Abfall nicht geleert
 T00089,2026-04-22 09:34,2026-04-27 17:15,Lärm,2.31,2,Facility,Telefonate im Grossraum stören
 T00090,2026-04-23 11:37,2026-04-28 08:00,Lärm,1.07,1,Facility,Drucker zu laut
 T00091,2026-04-24 12:53,2026-04-30 10:03,Reinigung,1.24,1,Facility,Tisch nicht gereinigt
 T00092,2026-04-27 10:14,2026-04-28 07:47,Reinigung,2.52,2,Facility,Tisch nicht gereinigt
-T00093,2026-04-28 07:47,2026-04-29 07:33,Dockingstation,3.47,3,IT,Kein Strom über Dockingstation
+T00093,2026-04-28 07:47,2026-04-29 07:33,Dockingstation,3.OG 47,3,IT,Kein Strom über Dockingstation
 T00094,2026-04-29 15:05,2026-05-02 08:34,Licht,3.10,3,Facility,"Blendung durch Sonne, Storen klemmt"
-T00095,2026-04-30 10:37,2026-05-01 07:14,Dockingstation,1.09,1,IT,Dockingstation erkennt Laptop nicht
+T00095,2026-04-30 10:37,2026-05-01 07:14,Dockingstation,Platz 1.09,1,IT,Dockingstation erkennt Laptop nicht
 T00096,2026-05-01 14:03,2026-05-07 12:47,Lärm,1.04,1,Facility,Telefonate im Grossraum stören
 T00097,2026-05-04 13:29,2026-05-07 11:24,Lärm,1.20,1,Facility,Drucker zu laut
-T00098,2026-05-05 08:29,2026-05-08 14:58,Möbel,2.69,2,Facility,Stuhl defekt
+T00098,2026-05-05 08:29,2026-05-08 14:58,Möbel,2.OG 69,2,Facility,Stuhl defekt
 T00099,2026-05-06 15:01,2026-05-11 12:05,Klima,2.60,2,Facility,"Über 28 Grad, unerträglich"
 T00100,2026-05-07 14:48,2026-05-08 08:43,Dockingstation,2.16,2,IT,Dockingstation erkennt Laptop nicht
-T00101,2026-05-08 16:00,2026-05-11 10:24,Dockingstation,3.49,3,IT,Dockingstation erkennt Laptop nicht
+T00101,2026-05-08 16:00,2026-05-11 10:24,Dockingstation,Platz 3.49,3,IT,Dockingstation erkennt Laptop nicht
 T00102,2026-05-11 13:25,2026-05-13 07:32,Dockingstation,2.27,2,IT,Kein Strom über Dockingstation
-T00103,2026-05-12 11:23,2026-05-16 16:13,Reinigung,2.44,2,Facility,Abfall nicht geleert
+T00103,2026-05-12 11:23,2026-05-16 16:13,Reinigung,2.OG 44,2,Facility,Abfall nicht geleert
 T00104,2026-05-13 16:50,2026-05-16 11:16,Dockingstation,2.70,2,IT,Dockingstation erkennt Laptop nicht
-T00105,2026-05-15 07:31,2026-05-17 09:16,Dockingstation,3.40,3,IT,Dockingstation erkennt Laptop nicht
+T00105,2026-05-15 07:31,2026-05-17 09:16,Dockingstation,3-40,3,IT,Dockingstation erkennt Laptop nicht
 T00106,2026-05-15 09:55,2026-05-18 14:48,Lärm,2.43,2,Facility,Drucker zu laut
 T00107,2026-05-18 10:02,2026-05-19 10:32,Möbel,2.31,2,Facility,Tisch lässt sich nicht verstellen
 T00108,2026-05-18 15:45,2026-05-20 16:40,Bildschirm,3.09,3,IT,Zweiter Bildschirm bleibt schwarz
-T00109,2026-05-19 14:01,2026-05-20 10:47,Bildschirm,3.35,3,IT,Bildschirm flackert
+T00109,2026-05-19 14:01,2026-05-20 10:47,Bildschirm,3.35 ,3,IT,Bildschirm flackert
 T00110,2026-05-20 13:33,2026-05-21 08:57,Reinigung,3.64,3,Facility,Abfall nicht geleert
 T00111,2026-05-21 14:03,2026-05-23 10:14,Reinigung,3.60,3,Facility,Abfall nicht geleert
-T00112,2026-05-22 10:28,2026-05-27 16:14,Reinigung,1.10,1,Facility,Tisch nicht gereinigt
+T00112,2026-05-22 10:28,2026-05-27 16:14,Reinigung,1.OG 10,1,Facility,Tisch nicht gereinigt
 T00113,2026-05-22 10:53,2026-06-14 13:51,Klima,3.43,3,Vermieter,Klimaanlage läuft nicht
 T00114,2026-05-26 08:23,2026-05-27 07:54,Reinigung,3.36,3,Facility,Tisch nicht gereinigt
 T00115,2026-05-27 07:13,2026-05-29 08:41,WLAN,3.67,3,IT,Langsames WLAN in der Ecke
@@ -122,16 +122,16 @@ T00120,2026-06-03 10:27,2026-06-03 08:03,Bildschirm,2.25,2,IT,Zweiter Bildschirm
 T00121,2026-06-05 11:34,2026-06-06 12:51,Bildschirm,2.18,2,IT,Bildschirm flackert
 T00122,2026-06-05 09:21,2026-06-05 15:06,Bildschirm,3.58,3,IT,Bildschirm flackert wieder
 T00123,2026-06-08 12:16,2026-06-10 09:07,Lärm,2.51,2,Facility,Telefonate im Grossraum stören
-T00124,2026-06-08 09:14,2026-07-18 16:52,Klima,3.08,3,Vermieter,Viel zu heiss am Nachmittag
-T00125,2026-06-09 12:58,2026-06-09 15:00,Dockingstation,3.43,3,IT,Dockingstation erkennt Laptop nicht
-T00126,2026-06-10 14:45,2026-06-13 11:58,Bildschirm,3.16,3,IT,Bildschirm flackert wieder
+T00124,2026-06-08 09:14,2026-07-18 16:52,Klima,3.OG 08,3,Vermieter,Viel zu heiss am Nachmittag
+T00125,2026-06-09 12:58,2026-06-09 15:00,Dockingstation,Platz 3.43,3,IT,Dockingstation erkennt Laptop nicht
+T00126,2026-06-10 14:45,2026-06-13 11:58,Bildschirm,3.16 ,3,IT,Bildschirm flackert wieder
 T00127,2026-06-10 10:43,2026-07-06 13:10,Klima,3.47,3,Vermieter,Klimaanlage läuft nicht
-T00128,2026-06-11 08:29,2026-06-12 10:49,Lärm,3.13,3,Facility,Drucker zu laut
-T00129,2026-06-12 13:27,2026-06-16 11:59,Licht,2.23,2,Facility,Lampe defekt
-T00130,2026-06-15 13:31,2026-06-17 15:19,Bildschirm,2.57,2,IT,Bildschirm flackert
+T00128,2026-06-11 08:29,2026-06-12 10:49,Lärm,3.13 ,3,Facility,Drucker zu laut
+T00129,2026-06-12 13:27,2026-06-16 11:59,Licht,2-23,2,Facility,Lampe defekt
+T00130,2026-06-15 13:31,2026-06-17 15:19,Bildschirm,Platz 2.57,2,IT,Bildschirm flackert
 T00131,2026-06-15 15:10,2026-07-24 08:42,Klima,3.31,3,Vermieter,Viel zu heiss am Nachmittag
-T00132,2026-06-16 08:37,2026-06-17 09:17,Dockingstation,3.34,3,IT,Dockingstation erkennt Laptop nicht
-T00133,2026-06-17 15:31,2026-06-20 09:08,Dockingstation,1.22,1,IT,Dockingstation erkennt Laptop nicht
+T00132,2026-06-16 08:37,2026-06-17 09:17,Dockingstation,Platz 3.34,3,IT,Dockingstation erkennt Laptop nicht
+T00133,2026-06-17 15:31,2026-06-20 09:08,Dockingstation,1.22 ,1,IT,Dockingstation erkennt Laptop nicht
 T00134,2026-06-17 16:23,2026-06-19 15:17,Bildschirm,2.65,2,IT,Zweiter Bildschirm bleibt schwarz
 T00135,2026-06-18 09:18,2026-06-23 13:05,Licht,2.68,2,Facility,"Blendung durch Sonne, Storen klemmt"
 T00136,2026-06-18 13:05,2026-07-24 13:56,Klima,3.07,3,Vermieter,Viel zu heiss am Nachmittag
@@ -147,7 +147,7 @@ T00145,2026-06-26 10:38,2026-06-29 08:14,Lärm,2.03,2,Facility,Drucker zu laut
 T00146,2026-06-29 08:24,2026-07-02 14:38,Lärm,2.52,2,Facility,Telefonate im Grossraum stören
 T00147,2026-06-29 09:59,2026-07-04 12:37,Lärm,2.30,2,Facility,Telefonate im Grossraum stören
 T00148,2026-06-30 09:19,2026-07-05 09:26,Reinigung,3.24,3,Facility,Abfall nicht geleert
-T00149,2026-07-01 07:48,2026-07-02 11:36,WLAN,2.43,2,IT,WLAN bricht ab
+T00149,2026-07-01 07:48,2026-07-02 11:36,WLAN,2.OG 43,2,IT,WLAN bricht ab
 T00150,2026-07-01 11:29,2026-08-12 13:02,Klima,3.31,3,Vermieter,Klimaanlage läuft nicht
 T00151,2026-07-02 08:24,2026-07-05 07:30,Bildschirm,3.20,3,IT,Bildschirm flackert
 T00152,2026-07-03 07:45,2026-07-05 10:15,Dockingstation,2.31,2,IT,Dockingstation erkennt Laptop nicht
@@ -156,13 +156,13 @@ T00154,2026-07-06 13:58,2026-07-08 15:44,WLAN,2.65,2,IT,WLAN bricht ab
 T00155,2026-07-07 15:29,2026-07-09 13:02,Reinigung,3.55,3,Facility,Tisch nicht gereinigt
 T00156,2026-07-08 13:31,2026-07-13 12:43,Möbel,2.32,2,Facility,Stuhl defekt
 T00157,2026-07-08 08:00,2026-07-24 09:09,Klima,3.55,3,Vermieter,"Über 28 Grad, unerträglich"
-T00158,2026-07-09 09:41,2026-07-12 09:10,Dockingstation,2.02,2,IT,Kein Strom über Dockingstation
+T00158,2026-07-09 09:41,2026-07-12 09:10,Dockingstation,2-02,2,IT,Kein Strom über Dockingstation
 T00159,2026-07-09 07:33,2026-07-30 10:34,Klima,3.21,3,Vermieter,Viel zu heiss am Nachmittag
 T00160,2026-07-10 11:59,2026-07-16 13:05,Lärm,3.25,3,Facility,Drucker zu laut
 T00161,2026-07-13 15:03,2026-07-15 13:03,Klima,2.52,2,Facility,Klimaanlage läuft nicht
 T00162,2026-07-13 12:04,2026-07-29 09:32,Klima,3.35,3,Vermieter,"Über 28 Grad, unerträglich"
 T00163,2026-07-14 09:05,2026-07-17 08:54,Licht,3.25,3,Facility,Lampe defekt
-T00164,2026-07-14 15:50,2026-07-24 11:48,Klima,3.57,3,Vermieter,"Über 28 Grad, unerträglich"
+T00164,2026-07-14 15:50,2026-07-24 11:48,Klima,3-57,3,Vermieter,"Über 28 Grad, unerträglich"
 T00165,2026-07-15 08:48,2026-07-17 08:53,Möbel,1.21,1,Facility,Tisch lässt sich nicht verstellen
 T00166,2026-07-16 10:37,2026-07-19 15:16,Klima,3.61,3,Facility,"Über 28 Grad, unerträglich"
 T00167,2026-07-16 11:35,2026-07-17 08:00,Bildschirm,2.65,2,IT,Bildschirm flackert wieder
@@ -170,7 +170,7 @@ T00168,2026-07-17 14:58,2026-07-20 09:16,Lärm,2.17,2,Facility,Drucker zu laut
 T00169,2026-07-17 07:48,2026-08-24 12:26,Klima,3.46,3,Vermieter,"Über 28 Grad, unerträglich"
 T00170,2026-07-20 12:57,2026-07-22 11:10,Bildschirm,3.58,3,IT,Zweiter Bildschirm bleibt schwarz
 T00171,2026-07-20 16:22,2026-08-10 16:48,Klima,3.12,3,Vermieter,Klimaanlage läuft nicht
-T00172,2026-07-21 08:47,2026-07-23 08:38,Reinigung,2.30,2,Facility,Tisch nicht gereinigt
+T00172,2026-07-21 08:47,2026-07-23 08:38,Reinigung,2.OG 30,2,Facility,Tisch nicht gereinigt
 T00173,2026-07-22 12:03,2026-07-23 10:48,Reinigung,3.57,3,Facility,Abfall nicht geleert
 T00174,2026-07-22 07:03,2026-08-15 07:18,Klima,3.24,3,Vermieter,Klimaanlage läuft nicht
 T00175,2026-07-22 12:06,2026-07-23 17:15,Bildschirm,2.65,2,IT,Bildschirm flackert
@@ -188,62 +188,62 @@ T00186,2026-07-31 08:21,2026-08-25 16:12,Klima,3.33,3,Vermieter,Viel zu heiss am
 T00187,2026-08-03 15:42,2026-08-05 14:24,Lärm,3.02,3,Facility,Drucker zu laut
 T00188,2026-08-03 14:41,2026-09-12 17:41,Klima,3.21,3,Vermieter,"Über 28 Grad, unerträglich"
 T00189,2026-08-04 15:23,2026-08-09 10:49,Möbel,3.63,3,Facility,Stuhl defekt
-T00190,2026-08-05 15:45,2026-08-07 13:57,Dockingstation,2.67,2,IT,Dockingstation erkennt Laptop nicht
+T00190,2026-08-05 15:45,2026-08-07 13:57,Dockingstation,2-67,2,IT,Dockingstation erkennt Laptop nicht
 T00191,2026-08-06 09:07,2026-08-09 09:24,Reinigung,3.52,3,Facility,Tisch nicht gereinigt
 T00192,2026-08-06 11:44,2026-09-11 09:58,Klima,3.70,3,Vermieter,Viel zu heiss am Nachmittag
 T00193,2026-08-07 10:25,2026-08-10 17:19,Klima,2.08,2,Facility,Viel zu heiss am Nachmittag
-T00194,2026-08-10 16:41,2026-08-13 07:42,Licht,3.29,3,Facility,Lampe defekt
+T00194,2026-08-10 16:41,2026-08-13 07:42,Licht,3.OG 29,3,Facility,Lampe defekt
 T00195,2026-08-10 14:45,2026-08-22 07:38,Klima,3.09,3,Vermieter,Klimaanlage läuft nicht
 T00196,2026-08-10 07:09,2026-08-11 15:12,Bildschirm,2.40,2,IT,Bildschirm flackert wieder
 T00197,2026-08-11 12:38,2026-08-14 09:27,Möbel,3.20,3,Facility,Stuhl defekt
 T00198,2026-08-11 11:49,2026-08-13 09:42,Bildschirm,3.58,3,IT,Bildschirm flackert wieder
 T00199,2026-08-12 16:27,2026-08-15 07:25,Möbel,2.44,2,Facility,Stuhl defekt
 T00200,2026-08-12 09:50,2026-08-13 08:05,Bildschirm,3.58,3,IT,Zweiter Bildschirm bleibt schwarz
-T00201,2026-08-13 07:23,2026-08-14 07:39,Bildschirm,2.41,2,IT,Bildschirm flackert wieder
+T00201,2026-08-13 07:23,2026-08-14 07:39,Bildschirm,Platz 2.41,2,IT,Bildschirm flackert wieder
 T00202,2026-08-13 09:17,2026-09-23 15:27,Klima,3.69,3,Vermieter,Viel zu heiss am Nachmittag
-T00203,2026-08-14 13:13,2026-08-15 08:39,Klima,3.56,3,Facility,"Über 28 Grad, unerträglich"
+T00203,2026-08-14 13:13,2026-08-15 08:39,Klima,Platz 3.56,3,Facility,"Über 28 Grad, unerträglich"
 T00204,2026-08-14 08:46,2026-09-05 15:52,Klima,3.56,3,Vermieter,"Über 28 Grad, unerträglich"
-T00205,2026-08-17 13:27,2026-08-19 08:59,Möbel,3.67,3,Facility,Stuhl defekt
+T00205,2026-08-17 13:27,2026-08-19 08:59,Möbel,3-67,3,Facility,Stuhl defekt
 T00206,2026-08-17 07:34,2026-09-04 08:06,Klima,3.48,3,Vermieter,Viel zu heiss am Nachmittag
 T00207,2026-08-18 08:18,2026-08-20 07:42,Klima,2.23,2,Facility,Viel zu heiss am Nachmittag
 T00208,2026-08-19 12:41,2026-08-25 09:24,Möbel,3.71,3,Facility,Tisch lässt sich nicht verstellen
 T00209,2026-08-19 08:58,2026-09-14 11:28,Klima,3.45,3,Vermieter,Klimaanlage läuft nicht
 T00210,2026-08-20 14:40,2026-08-23 13:44,Möbel,2.59,2,Facility,Tisch lässt sich nicht verstellen
-T00211,2026-08-20 12:16,2026-09-27 08:53,Klima,3.59,3,Vermieter,"Über 28 Grad, unerträglich"
+T00211,2026-08-20 12:16,2026-09-27 08:53,Klima,3-59,3,Vermieter,"Über 28 Grad, unerträglich"
 T00212,2026-08-20 16:42,2026-08-25 07:23,Lärm,3.42,3,Facility,Telefonate im Grossraum stören
 T00213,2026-08-21 14:33,2026-08-23 14:55,Dockingstation,2.22,2,IT,Dockingstation erkennt Laptop nicht
 T00214,2026-08-21 08:41,2026-09-03 16:39,Klima,3.44,3,Vermieter,Klimaanlage läuft nicht
 T00215,2026-08-24 09:22,2026-08-27 07:23,Möbel,2.40,2,Facility,Stuhl defekt
 T00216,2026-08-24 10:14,2026-09-08 07:16,Klima,3.59,3,Vermieter,"Über 28 Grad, unerträglich"
 T00217,2026-08-25 11:29,2026-08-27 08:32,Reinigung,2.21,2,Facility,Tisch nicht gereinigt
-T00218,2026-08-26 08:32,2026-08-28 16:30,Dockingstation,1.21,1,IT,Dockingstation erkennt Laptop nicht
+T00218,2026-08-26 08:32,2026-08-28 16:30,Dockingstation,1-21,1,IT,Dockingstation erkennt Laptop nicht
 T00219,2026-08-26 14:37,2026-09-05 10:51,Klima,3.12,3,Vermieter,Klimaanlage läuft nicht
 T00220,2026-08-27 07:02,2026-08-28 07:59,WLAN,2.71,2,IT,Langsames WLAN in der Ecke
 T00221,2026-08-27 15:09,2026-09-17 10:51,Klima,3.71,3,Vermieter,Viel zu heiss am Nachmittag
-T00222,2026-08-28 11:36,2026-08-29 12:40,WLAN,3.33,3,IT,WLAN bricht ab
+T00222,2026-08-28 11:36,2026-08-29 12:40,WLAN,3.33 ,3,IT,WLAN bricht ab
 T00223,2026-08-31 16:01,2026-09-02 16:32,Möbel,3.71,3,Facility,Tisch lässt sich nicht verstellen
 T00224,2026-09-01 13:14,2026-09-02 07:24,Bildschirm,3.64,3,IT,Bildschirm flackert wieder
-T00225,2026-09-02 09:05,2026-09-02 17:13,WLAN,2.55,2,IT,WLAN bricht ab
+T00225,2026-09-02 09:05,2026-09-02 17:13,WLAN,Platz 2.55,2,IT,WLAN bricht ab
 T00226,2026-09-02 07:50,2026-10-14 08:03,Klima,3.08,3,Vermieter,"Über 28 Grad, unerträglich"
-T00227,2026-09-03 10:55,2026-09-06 08:26,Dockingstation,3.70,3,IT,Kein Strom über Dockingstation
+T00227,2026-09-03 10:55,2026-09-06 08:26,Dockingstation,3.70 ,3,IT,Kein Strom über Dockingstation
 T00228,2026-09-03 08:05,2026-09-07 15:57,Lärm,2.31,2,Facility,Telefonate im Grossraum stören
 T00229,2026-09-04 13:21,2026-09-07 14:48,Lärm,2.47,2,Facility,Telefonate im Grossraum stören
 T00230,2026-09-04 10:43,2026-09-23 17:36,Klima,3.33,3,Vermieter,"Über 28 Grad, unerträglich"
-T00231,2026-09-07 11:04,2026-09-10 16:58,Reinigung,2.68,2,Facility,Tisch nicht gereinigt
+T00231,2026-09-07 11:04,2026-09-10 16:58,Reinigung,2.OG 68,2,Facility,Tisch nicht gereinigt
 T00232,2026-09-07 15:53,2026-09-19 14:44,Klima,3.71,3,Vermieter,"Über 28 Grad, unerträglich"
 T00233,2026-09-08 16:33,2026-09-09 10:01,Bildschirm,3.23,3,IT,Zweiter Bildschirm bleibt schwarz
 T00234,2026-09-09 10:26,2026-09-15 13:02,Reinigung,3.39,3,Facility,Abfall nicht geleert
-T00235,2026-09-09 15:46,2026-09-10 11:46,Bildschirm,3.34,3,IT,Bildschirm flackert
+T00235,2026-09-09 15:46,2026-09-10 11:46,Bildschirm,3-34,3,IT,Bildschirm flackert
 T00236,2026-09-10 15:58,2026-09-12 09:43,Möbel,1.02,1,Facility,Stuhl defekt
-T00237,2026-09-11 11:30,2026-09-13 16:57,WLAN,3.50,3,IT,WLAN bricht ab
+T00237,2026-09-11 11:30,2026-09-13 16:57,WLAN,3.OG 50,3,IT,WLAN bricht ab
 T00238,2026-09-14 14:33,2026-09-15 15:07,Klima,2.43,2,Facility,Viel zu heiss am Nachmittag
 T00239,2026-09-15 10:09,2026-09-17 17:30,Klima,2.18,2,Facility,Klimaanlage läuft nicht
 T00240,2026-09-16 08:37,2026-09-20 08:52,Reinigung,3.23,3,Facility,Tisch nicht gereinigt
 T00241,2026-09-17 13:48,2026-09-22 07:44,Licht,3.22,3,Facility,"Blendung durch Sonne, Storen klemmt"
-T00242,2026-09-18 07:42,2026-09-21 14:35,Möbel,2.42,2,Facility,Stuhl defekt
+T00242,2026-09-18 07:42,2026-09-21 14:35,Möbel,2-42,2,Facility,Stuhl defekt
 T00243,2026-09-21 12:14,2026-09-22 07:25,WLAN,1.15,1,IT,Langsames WLAN in der Ecke
 T00244,2026-09-22 14:19,2026-09-24 15:23,Dockingstation,2.61,2,IT,Kein Strom über Dockingstation
-T00245,2026-09-23 15:00,2026-09-27 07:16,Licht,2.48,2,Facility,"Blendung durch Sonne, Storen klemmt"
+T00245,2026-09-23 15:00,2026-09-27 07:16,Licht,Platz 2.48,2,Facility,"Blendung durch Sonne, Storen klemmt"
 T00246,2026-09-24 07:03,2026-09-27 09:09,Möbel,2.68,2,Facility,Tisch lässt sich nicht verstellen
 T00247,2026-09-25 11:38,2026-09-30 07:30,Klima,3.67,3,Facility,Klimaanlage läuft nicht
 T00248,2026-09-28 16:41,2026-10-03 11:45,Klima,3.27,3,Facility,Viel zu heiss am Nachmittag
@@ -252,7 +252,7 @@ T00250,2026-09-30 17:00,2026-10-01 16:12,Dockingstation,3.22,3,IT,Dockingstation
 T00251,2026-10-01 14:12,2026-10-03 11:05,Lärm,3.67,3,Facility,Telefonate im Grossraum stören
 T00252,2026-10-01 12:26,2026-10-04 07:14,Lärm,2.31,2,Facility,Telefonate im Grossraum stören
 T00253,2026-10-02 10:08,2026-10-04 15:03,Dockingstation,2.67,2,IT,Dockingstation erkennt Laptop nicht
-T00254,2026-10-02 15:04,2026-10-05 08:12,Lärm,3.31,3,Facility,Drucker zu laut
+T00254,2026-10-02 15:04,2026-10-05 08:12,Lärm,3.31 ,3,Facility,Drucker zu laut
 T00255,2026-10-05 09:57,2026-10-05 16:44,Dockingstation,3.41,3,IT,Kein Strom über Dockingstation
 T00256,2026-10-06 09:26,2026-10-08 14:54,Dockingstation,3.06,3,IT,Dockingstation erkennt Laptop nicht
 T00257,2026-10-07 16:38,2026-10-10 07:56,WLAN,3.60,3,IT,WLAN bricht ab
@@ -265,16 +265,16 @@ T00263,2026-10-15 15:26,2026-10-20 14:32,Reinigung,3.65,3,Facility,Tisch nicht g
 T00264,2026-10-15 10:08,2026-10-18 16:52,Lärm,3.31,3,Facility,Drucker zu laut
 T00265,2026-10-16 11:23,2026-10-17 14:58,WLAN,1.04,1,IT,WLAN bricht ab
 T00266,2026-10-19 08:10,2026-10-21 08:28,Licht,2.39,2,Facility,"Blendung durch Sonne, Storen klemmt"
-T00267,2026-10-20 08:52,2026-10-24 08:50,Möbel,3.60,3,Facility,Tisch lässt sich nicht verstellen
+T00267,2026-10-20 08:52,2026-10-24 08:50,Möbel,3.OG 60,3,Facility,Tisch lässt sich nicht verstellen
 T00268,2026-10-21 12:38,2026-10-24 14:54,Licht,2.16,2,Facility,"Blendung durch Sonne, Storen klemmt"
-T00269,2026-10-22 14:59,2026-10-24 10:21,WLAN,2.26,2,IT,Langsames WLAN in der Ecke
+T00269,2026-10-22 14:59,2026-10-24 10:21,WLAN,2.OG 26,2,IT,Langsames WLAN in der Ecke
 T00270,2026-10-23 10:12,2026-10-24 09:07,Licht,2.26,2,Facility,"Blendung durch Sonne, Storen klemmt"
 T00271,2026-10-26 14:17,2026-10-29 07:25,Dockingstation,2.59,2,IT,Dockingstation erkennt Laptop nicht
 T00272,2026-10-26 15:56,2026-10-28 14:53,Bildschirm,3.47,3,IT,Zweiter Bildschirm bleibt schwarz
-T00273,2026-10-27 11:29,2026-10-28 16:36,WLAN,2.16,2,IT,Langsames WLAN in der Ecke
+T00273,2026-10-27 11:29,2026-10-28 16:36,WLAN,2-16,2,IT,Langsames WLAN in der Ecke
 T00274,2026-10-27 12:14,2026-10-29 10:10,Bildschirm,3.58,3,IT,Bildschirm flackert
 T00275,2026-10-28 11:26,2026-10-30 13:41,Bildschirm,2.72,2,IT,Zweiter Bildschirm bleibt schwarz
-T00276,2026-10-29 15:57,2026-10-30 12:01,Dockingstation,1.24,1,IT,Dockingstation erkennt Laptop nicht
+T00276,2026-10-29 15:57,2026-10-30 12:01,Dockingstation,1-24,1,IT,Dockingstation erkennt Laptop nicht
 T00277,2026-10-30 08:43,2026-11-04 09:32,Reinigung,2.42,2,Facility,Tisch nicht gereinigt
 T00278,2026-11-02 09:33,2026-11-07 10:30,Lärm,2.50,2,Facility,Drucker zu laut
 T00279,2026-11-03 08:39,2026-11-06 12:55,Bildschirm,2.05,2,IT,Bildschirm flackert wieder
@@ -287,8 +287,8 @@ T00285,2026-11-10 15:07,2026-11-11 11:20,Bildschirm,3.58,3,IT,Bildschirm flacker
 T00286,2026-11-10 14:04,2026-11-12 08:19,Bildschirm,2.65,2,IT,Bildschirm flackert wieder
 T00287,2026-11-11 16:19,2026-11-14 09:39,Lärm,3.44,3,Facility,Telefonate im Grossraum stören
 T00288,2026-11-12 08:31,2026-11-13 15:42,Dockingstation,3.18,3,IT,Dockingstation erkennt Laptop nicht
-T00289,2026-11-13 13:50,2026-11-15 10:01,Bildschirm,2.16,2,IT,Bildschirm flackert
-T00290,2026-11-16 10:45,2026-11-18 11:09,Bildschirm,2.06,2,IT,Zweiter Bildschirm bleibt schwarz
+T00289,2026-11-13 13:50,2026-11-15 10:01,Bildschirm,2.OG 16,2,IT,Bildschirm flackert
+T00290,2026-11-16 10:45,2026-11-18 11:09,Bildschirm,2.06 ,2,IT,Zweiter Bildschirm bleibt schwarz
 T00291,2026-11-17 07:37,2026-11-20 07:34,Lärm,3.45,3,Facility,Telefonate im Grossraum stören
 T00292,2026-11-18 15:32,2026-11-19 17:45,Möbel,3.35,3,Facility,Stuhl defekt
 T00293,2026-11-19 11:14,2026-11-21 09:41,Bildschirm,3.35,3,IT,Bildschirm flackert
@@ -302,8 +302,8 @@ T00300,2026-11-27 11:29,2026-11-29 17:28,WLAN,3.39,3,IT,Langsames WLAN in der Ec
 T00301,2026-11-30 08:46,2026-12-04 08:37,Möbel,2.39,2,Facility,Tisch lässt sich nicht verstellen
 T00302,2026-12-01 11:37,2026-12-04 17:09,Reinigung,2.69,2,Facility,Tisch nicht gereinigt
 T00303,2026-12-02 15:52,2026-12-05 09:32,Lärm,2.64,2,Facility,Drucker zu laut
-T00304,2026-12-03 07:14,2026-12-06 11:39,Möbel,3.62,3,Facility,Tisch lässt sich nicht verstellen
-T00305,2026-12-04 13:16,2026-12-05 09:08,Möbel,1.04,1,Facility,Stuhl defekt
+T00304,2026-12-03 07:14,2026-12-06 11:39,Möbel,3.62 ,3,Facility,Tisch lässt sich nicht verstellen
+T00305,2026-12-04 13:16,2026-12-05 09:08,Möbel,Platz 1.04,1,Facility,Stuhl defekt
 T00306,2026-12-07 11:04,2026-12-12 13:49,Licht,2.27,2,Facility,Lampe defekt
 T00307,2026-12-09 11:48,2026-12-14 09:31,Reinigung,3.46,3,Facility,Abfall nicht geleert
 T00308,2026-12-10 12:07,2026-12-16 08:38,Möbel,1.23,1,Facility,Stuhl defekt
@@ -313,4 +313,4 @@ T00311,2026-12-15 14:16,,Reinigung,2.43,2,Facility,Abfall nicht geleert
 T00312,2026-12-15 09:11,2026-12-18 08:55,Bildschirm,3.58,3,IT,Bildschirm flackert wieder
 T00313,2026-12-16 08:43,2026-12-16 16:11,Bildschirm,3.70,3,IT,Zweiter Bildschirm bleibt schwarz
 T00314,2026-12-17 07:50,,Licht,3.68,3,Facility,"Blendung durch Sonne, Storen klemmt"
-T00315,2026-12-18 16:46,,Klima,2.18,2,Facility,Klimaanlage läuft nicht
+T00315,2026-12-18 16:46,,Klima,2-18,2,Facility,Klimaanlage läuft nicht
