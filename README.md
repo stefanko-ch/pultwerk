@@ -1,5 +1,7 @@
 # Pultwerk AG: Brauchen wir den dritten Stock noch?
 
+<img src="assets/pultwerk_plakat.svg" alt="Plakat der Pultwerk AG: Immer ein Platz frei. Ausser am Dienstag." width="240" align="right">
+
 Ihr seid die Assistenz der CEO der **Pultwerk AG**, eines Ingenieur- und Planungsbüros in Luzern.
 240 Mitarbeitende arbeiten hybrid auf drei gemieteten Stockwerken mit 168 Arbeitsplätzen.
 Feste Plätze gibt es keine: gebucht wird im Buchungstool, die Tür öffnet der Badge.
