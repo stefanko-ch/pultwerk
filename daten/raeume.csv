@@ -1,0 +1,10 @@
+raum_id,name,stockwerk,plaetze,ausstattung
+R1-PIL,Pilatus,1,14,"Videokonferenz-System, Whiteboard"
+R1-RIG,Rigi,1,8,Bildschirm
+R1-BUE,Bürgenstock,1,6,Bildschirm
+R1-TIT,Titlis,1,4,Bildschirm
+R2-REU,Reuss,2,8,"Bildschirm, Whiteboard"
+R2-EMM,Emme,2,6,Bildschirm
+R2-AA,Aa,2,4,keine
+R3-SEE,Seetal,3,6,Bildschirm
+R3-ENT,Entlebuch,3,4,keine
